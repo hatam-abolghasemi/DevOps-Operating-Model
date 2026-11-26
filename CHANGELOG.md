@@ -6,6 +6,7 @@ All notable changes to the DevOps Operating Model (named Open Kitchen until 2.0.
 
 ### Added
 
+- Languages convention: C, Rust and Go are accepted for everything except frontend; a language earns its place on CPU, memory, latency and community together, performance alone is not enough, the host's language is used when code runs inside a host that brings its own runtime, and the bar is the result, not the language.
 - Images convention: registry paths mirror repository paths, upstream images keep their path behind a proxy cache, tools are tagged by release version and apps by commit SHA, tags never move, manifests and `FROM` lines reference images by tag and digest, any base OS is allowed, and images never run as root.
 
 ### Changed
